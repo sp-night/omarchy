@@ -10,41 +10,41 @@
 mode = "dark"
 
 # The signature colour: the focused window, the bar, the prompt.
-accent    = "#e3a068"
-selection = "#313436"
-muted     = "#767d88"
+accent    = "#f3a562"
+selection = "#2d2f31"
+muted     = "#838a95"
 
 # Selected text keeps its colour, as in the terminal ports.
-selection_foreground = "#c7cdd6"
+selection_foreground = "#d0d6df"
 
 # Omarchy defaults this to a fixed grey that belongs to no palette.
-hyprland_inactive_border = "#414346"
+hyprland_inactive_border = "#47494c"
 
 # The palette has one surface below the background, so both darker steps land on it
 # rather than on a shade nobody measured.
-background         = "#1c1e20"
-dark_background    = "#151719"
-darker_background  = "#151719"
-lighter_background = "#26282a"
+background         = "#141618"
+dark_background    = "#0d0f10"
+darker_background  = "#0d0f10"
+lighter_background = "#1f2123"
 
 # One measured step above the main text, so `light_foreground` stays on it.
-foreground        = "#c7cdd6"
-dark_foreground   = "#8d949f"
-light_foreground  = "#c7cdd6"
-bright_foreground = "#dae1ea"
+foreground        = "#d0d6df"
+dark_foreground   = "#9ca4af"
+light_foreground  = "#d0d6df"
+bright_foreground = "#e4eaf3"
 
 # `brown` is absent on purpose: Omarchy derives it from `orange`.
-red     = "#d87676"
-yellow  = "#e7cb8a"
-orange  = "#e3a068"
-green   = "#9acaa2"
-cyan    = "#77babf"
-blue    = "#7993cb"
-magenta = "#af97d3"
+red     = "#ea7f7f"
+yellow  = "#ebce8a"
+orange  = "#f3a562"
+green   = "#98d4a3"
+cyan    = "#73c2c8"
+blue    = "#829fdf"
+magenta = "#bca1e5"
 
-bright_red     = "#ed8988"
-bright_yellow  = "#fbdf9d"
-bright_green   = "#addeb5"
-bright_cyan    = "#8acdd2"
-bright_blue    = "#8ba6df"
-bright_magenta = "#c2aae7"
+bright_red     = "#ff9291"
+bright_yellow  = "#ffe29d"
+bright_green   = "#abe8b6"
+bright_cyan    = "#86d5db"
+bright_blue    = "#94b2f3"
+bright_magenta = "#cfb4f9"

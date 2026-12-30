@@ -12,7 +12,7 @@ mode = "dark"
 # The signature colour: the focused window, the bar, the prompt.
 accent    = "#f2984a"
 selection = "#272937"
-muted     = "#707380"
+muted     = "#878a97"
 
 # Selected text keeps its colour, as in the terminal ports.
 selection_foreground = "#d3d7eb"
@@ -29,22 +29,22 @@ lighter_background = "#1d1f2d"
 
 # One measured step above the main text, so `light_foreground` stays on it.
 foreground        = "#d3d7eb"
-dark_foreground   = "#868999"
+dark_foreground   = "#9fa2b3"
 light_foreground  = "#d3d7eb"
 bright_foreground = "#e7ebff"
 
 # `brown` is absent on purpose: Omarchy derives it from `orange`.
-red     = "#ea5d5d"
+red     = "#ea7a76"
 yellow  = "#f5c66b"
 orange  = "#f2984a"
 green   = "#89d093"
 cyan    = "#5dbec4"
-blue    = "#6e92de"
-magenta = "#b094e2"
+blue    = "#7a9eea"
+magenta = "#baa0ea"
 
-bright_red     = "#ff716f"
+bright_red     = "#ff8d88"
 bright_yellow  = "#ffdc9c"
 bright_green   = "#9ce4a6"
 bright_cyan    = "#71d1d7"
-bright_blue    = "#80a5f2"
-bright_magenta = "#c3a7f6"
+bright_blue    = "#8cb1fe"
+bright_magenta = "#cdb3ff"
