@@ -42,6 +42,7 @@ port ghostty   ""    ghostty.conf
 port alacritty .toml alacritty.toml
 port kitty     .conf kitty.conf
 port helix     .toml helix.toml
+port btop      .theme btop.theme
 port eza       .yml  eza.yml
 
 mkdir -p "$dest/backgrounds"
