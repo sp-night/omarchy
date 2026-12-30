@@ -1,0 +1,53 @@
+---
+spn:
+  version: "1.4.0"
+  matrix: [flavor]
+  filename: "themes/sp_night_{{ .Flavor }}.toml"
+---
+# SP Night — {{ .FlavorLabel }}
+# {{ .FlavorDesc }}
+#
+# Generated from the SP Night palette — do not edit by hand.
+# {{ .Repo }}
+#
+# install: {{ .Install }}
+# enable:  {{ .Activate }}
+
+mode = "dark"
+
+# The signature colour: the focused window, the bar, the prompt.
+accent    = "{{ .R.ui.accent }}"
+selection = "{{ .R.ui.selection }}"
+muted     = "{{ .R.ui.fg_muted }}"
+
+# Omarchy defaults this to a fixed grey that belongs to no palette.
+hyprland_inactive_border = "{{ .R.ui.border }}"
+
+# The palette has one surface below the background, so both darker steps land on it
+# rather than on a shade nobody measured.
+background         = "{{ .R.ui.bg }}"
+dark_background    = "{{ .R.ui.bg_deep }}"
+darker_background  = "{{ .R.ui.bg_deep }}"
+lighter_background = "{{ .R.ui.panel }}"
+
+# One measured step above the main text, so `light_foreground` stays on it.
+foreground        = "{{ .R.ui.fg }}"
+dark_foreground   = "{{ .R.ui.fg_dim }}"
+light_foreground  = "{{ .R.ui.fg }}"
+bright_foreground = "{{ .R.ui.fg_bright }}"
+
+# `brown` is absent on purpose: Omarchy derives it from `orange`.
+red     = "{{ .R.ansi.red }}"
+yellow  = "{{ .R.ansi.yellow }}"
+orange  = "{{ .R.syntax.constant }}"
+green   = "{{ .R.ansi.green }}"
+cyan    = "{{ .R.ansi.cyan }}"
+blue    = "{{ .R.ansi.blue }}"
+magenta = "{{ .R.ansi.magenta }}"
+
+bright_red     = "{{ .R.ansi.bright_red }}"
+bright_yellow  = "{{ .R.ansi.bright_yellow }}"
+bright_green   = "{{ .R.ansi.bright_green }}"
+bright_cyan    = "{{ .R.ansi.bright_cyan }}"
+bright_blue    = "{{ .R.ansi.bright_blue }}"
+bright_magenta = "{{ .R.ansi.bright_magenta }}"

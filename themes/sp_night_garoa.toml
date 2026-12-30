@@ -1,0 +1,47 @@
+# SP Night — Garoa
+# A mesma janela, vista através do chuvisco. Cinza chapado — a garoa não esfria a cidade, ela desbota.
+#
+# Generated from the SP Night palette — do not edit by hand.
+# https://github.com/sp-night/omarchy
+#
+# install: ~/.config/omarchy/themes/sp-night-garoa/colors.toml
+# enable:  omarchy theme set sp-night-garoa
+
+mode = "dark"
+
+# The signature colour: the focused window, the bar, the prompt.
+accent    = "#e3a068"
+selection = "#313436"
+muted     = "#767d88"
+
+# Omarchy defaults this to a fixed grey that belongs to no palette.
+hyprland_inactive_border = "#414346"
+
+# The palette has one surface below the background, so both darker steps land on it
+# rather than on a shade nobody measured.
+background         = "#1c1e20"
+dark_background    = "#151719"
+darker_background  = "#151719"
+lighter_background = "#26282a"
+
+# One measured step above the main text, so `light_foreground` stays on it.
+foreground        = "#c7cdd6"
+dark_foreground   = "#8d949f"
+light_foreground  = "#c7cdd6"
+bright_foreground = "#dae1ea"
+
+# `brown` is absent on purpose: Omarchy derives it from `orange`.
+red     = "#d87676"
+yellow  = "#e7cb8a"
+orange  = "#e3a068"
+green   = "#9acaa2"
+cyan    = "#77babf"
+blue    = "#7993cb"
+magenta = "#af97d3"
+
+bright_red     = "#ed8988"
+bright_yellow  = "#fbdf9d"
+bright_green   = "#addeb5"
+bright_cyan    = "#8acdd2"
+bright_blue    = "#8ba6df"
+bright_magenta = "#c2aae7"
