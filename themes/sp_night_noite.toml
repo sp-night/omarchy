@@ -14,6 +14,9 @@ accent    = "#f2984a"
 selection = "#272937"
 muted     = "#707380"
 
+# Selected text keeps its colour, as in the terminal ports.
+selection_foreground = "#d3d7eb"
+
 # Omarchy defaults this to a fixed grey that belongs to no palette.
 hyprland_inactive_border = "#373943"
 
