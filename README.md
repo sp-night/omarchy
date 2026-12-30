@@ -51,9 +51,22 @@ the forest left to the accents — and the red-and-white tower lit at the summit
 
 ## Install
 
-An Omarchy theme is a directory in `~/.config/omarchy/themes/`, and its
-`colors.toml` is the palette every app's colours are generated from. So the
-flavour you pick is saved **as** `colors.toml`, in a folder named after it:
+Clone the repository and pick a flavour:
+
+```sh
+git clone https://github.com/sp-night/omarchy.git
+cd omarchy
+./install.sh garoa
+omarchy theme set sp-night-garoa
+```
+
+That builds a theme folder in `~/.config/omarchy/themes/`. Omarchy colours the
+whole desktop from its `colors.toml`, and the apps that have an SP Night port of
+their own (foot, Ghostty, Alacritty, Kitty, Helix) get that port's file instead
+of a generated one. It also links `~/.config/eza/theme.yml` to the current
+theme, unless you already have one.
+
+Only want the palette? It is a single file:
 
 ```sh
 mkdir -p ~/.config/omarchy/themes/sp-night-garoa
@@ -61,25 +74,14 @@ curl -Lo ~/.config/omarchy/themes/sp-night-garoa/colors.toml \
   https://raw.githubusercontent.com/sp-night/omarchy/main/themes/sp_night_garoa.toml
 ```
 
-Garoa also has a wallpaper. Without one the theme still works, on whatever
-background you add yourself:
-
-```sh
-mkdir -p ~/.config/omarchy/themes/sp-night-garoa/backgrounds
-curl -Lo ~/.config/omarchy/themes/sp-night-garoa/backgrounds/1-neblina.jpg \
-  https://raw.githubusercontent.com/sp-night/omarchy/main/backgrounds/garoa/1-neblina.jpg
-```
-
-Then switch to it, from the theme menu or the terminal:
-
-```sh
-omarchy theme set sp-night-garoa
-```
-
 > [!NOTE]
-> `omarchy theme install` expects a repository that holds a single theme.
-> This one holds three flavours, so copy the files as above instead.
+> `omarchy theme install` expects a repository that holds a single theme, and
+> drops terminal configs from it. Use the script instead.
 
+A foot window that is already open keeps Omarchy's own cursor colour, so open a
+new one after switching.
+
+Garoa ships a wallpaper; for the other two, add your own to `backgrounds/`.
 The wallpaper is a photograph under its own licence, not MIT: see
 [the credits](https://github.com/sp-night/omarchy/blob/main/backgrounds/CREDITS.md).
 
@@ -95,7 +97,7 @@ Omarchy derives one from `orange` on its own.
 | `background` / `foreground` | `ui.bg` / `ui.fg` | *laje* under the main text |
 | `dark_background` / `darker_background` | `ui.bg_deep` | both sink to the *vão*, the deepest surface the palette measures |
 | `lighter_background` | `ui.panel` | raised surfaces are exposed concrete |
-| `selection` | `ui.selection` | *vidro*, glass reflecting the street |
+| `selection` / `selection_foreground` | `ui.selection` / `ui.fg` | *vidro*, glass reflecting the street |
 | `bright_foreground` / `light_foreground` | `ui.fg_bright` / `ui.fg` | one measured step above the main text, not two |
 | `dark_foreground` / `muted` | `ui.fg_dim` / `ui.fg_muted` | secondary text, then placeholders, line numbers and hints |
 | `red` … `magenta` / `bright_*` | `ansi.*` | the same ANSI mapping as every terminal port |
