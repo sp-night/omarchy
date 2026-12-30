@@ -1,0 +1,50 @@
+# SP Night — Pico do Jaraguá
+# A mesma noite, vista do ponto mais alto da cidade. O escuro do noite girado para o verde da mata fechada — e a torre vermelha e branca acesa no topo.
+#
+# Generated from the SP Night palette — do not edit by hand.
+# https://github.com/sp-night/omarchy
+#
+# install: ~/.config/omarchy/themes/sp-night-jaragua/colors.toml
+# enable:  omarchy theme set sp-night-jaragua
+
+mode = "dark"
+
+# The signature colour: the focused window, the bar, the prompt.
+accent    = "#f2984a"
+selection = "#202622"
+muted     = "#838784"
+
+# Selected text keeps its colour, as in the terminal ports.
+selection_foreground = "#d3dad5"
+
+# Omarchy defaults this to a fixed grey that belongs to no palette.
+hyprland_inactive_border = "#323733"
+
+# The palette has one surface below the background, so both darker steps land on it
+# rather than on a shade nobody measured.
+background         = "#0c100d"
+dark_background    = "#050806"
+darker_background  = "#050806"
+lighter_background = "#151a17"
+
+# One measured step above the main text, so `light_foreground` stays on it.
+foreground        = "#d3dad5"
+dark_foreground   = "#9ca19d"
+light_foreground  = "#d3dad5"
+bright_foreground = "#e7eee9"
+
+# `brown` is absent on purpose: Omarchy derives it from `orange`.
+red     = "#ea7774"
+yellow  = "#f5c66b"
+orange  = "#f2984a"
+green   = "#79d488"
+cyan    = "#60bfb8"
+blue    = "#789dea"
+magenta = "#b99eea"
+
+bright_red     = "#ff8a86"
+bright_yellow  = "#ffdc9c"
+bright_green   = "#8ce99b"
+bright_cyan    = "#73d2cb"
+bright_blue    = "#8ab0fe"
+bright_magenta = "#ccb0fe"
